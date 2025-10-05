@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>WMS Provesi</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial; margin: 24px; }
+    header { margin-bottom: 16px; }
+    .badge { display:inline-block; padding:4px 8px; border:1px solid #ddd; border-radius:6px; font-size:12px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>WMS Provesi</h1>
+    <span class="badge">ASR: actualización &lt; 1s (p95)</span>
+  </header>
+  {% block content %}{% endblock %}
+</body>
+</html>
